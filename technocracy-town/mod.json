@@ -3,7 +3,7 @@
 	"description" : "New town made by Turbanellos, The Forgotten Fields",
 	"author" : "FF Team, mod : Turbanellos",
 	"contact" : "http://forum.vcmi.eu/index.php",
-	"version" : "0.30",
+	"version" : "0.31",
 	"modType" : "Town",	
 	"language": "english",
 	"english": {
@@ -21,6 +21,10 @@
 	},
 	"changelog" :
 	{
+		"0.31" : [
+			"VCMI 1.8 JSON migration: Migrated Death Stare to COMBAT_EVENT_TRIGGER definitions.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0."
+		],
 		"0.30"   : [ "Works with vcmi-1.7" ],
 		"0.22"   : [ "Synchronize the names of external dwellings with creature dwellings in town to avoid confusion.", "Typos" ],
 		"0.21"   : [ "English version" ],
