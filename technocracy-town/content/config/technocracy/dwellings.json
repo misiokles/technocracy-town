@@ -3,77 +3,136 @@
 		"types" : {
 			"thBarracks" : {
 				"name" : "Mercenary Base",
-				"creatures" : [[ "thlv1" ]],
+				"creatures" : [
+					[
+						"thlv1"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-1.def",
-						"mask" : [ "VVV", "VVV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"thSlaughterhouse" : {
 				"name" : "Firearms Foundry",
-				"creatures" : [[ "thlv2" ]],
+				"creatures" : [
+					[
+						"thlv2"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-2.def",
-						"mask" : [ "VVV", "VBV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"thFireBasin" : {
 				"name" : "Workshop",
-				"creatures" : [[ "thlv3" ]],
+				"creatures" : [
+					[
+						"thlv3"
+					]
+				],
 				"templates" : {
-					"default" : {	
+					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-3.def",
-						"mask" : [ "VVV", "VVB", "VBA" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VBA"
+						]
 					}
 				}
 			},
 			"thAirstrip" : {
 				"name" : "Technician Tower",
-				"creatures" : [[ "thlv4" ]],
+				"creatures" : [
+					[
+						"thlv4"
+					]
+				],
 				"templates" : {
 					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-4.def",
-						"mask" : [ "VVVV", "VVVV", "VVVV", "VVVB", "VVVA" ]
+						"mask" : [
+							"VVVV",
+							"VVVV",
+							"VVVV",
+							"VVVB",
+							"VVVA"
+						]
 					}
 				}
 			},
 			"thMachineShop" : {
 				"name" : "Institute of Genetics",
-				"creatures" : [[ "thlv5" ]],
+				"creatures" : [
+					[
+						"thlv5"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-5.def",
-						"mask" : [ "VVV", "VBV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VBV",
+							"VAB"
+						]
 					}
 				}
 			},
 			"thAncientRefinery" : {
 				"name" : "Technology Guild",
-				"creatures" : [[ "thlv6" ]],
+				"creatures" : [
+					[
+						"thlv6"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-6.def",
-						"mask" : [ "VVV", "VVB", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVB",
+							"VAB"
+						]
 					}
 				}
 			},
 			"thGarage" : {
 				"name" : "Temple of Technology",
-				"creatures" : [[ "thlv7" ]],
+				"creatures" : [
+					[
+						"thlv7"
+					]
+				],
 				"guards" : true,
 				"templates" : {
 					"default" : {
 						"animation" : "technocracy/map/dwellings/dwelling-7.def",
-				       "mask" : [ "VVV", "VVV", "VBV", "VAB" ]
+						"mask" : [
+							"VVV",
+							"VVV",
+							"VBV",
+							"VAB"
+						]
 					}
 				}
 			}
-		}		
+		}
 	}
 }

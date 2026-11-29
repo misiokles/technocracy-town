@@ -1,35 +1,40 @@
 {
-	"arela" : 
-	{
-
+	"arela" : {
 		"class" : "techknight",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Arela",
 			"biography" : "Arela is known as the perfect female cyborg. Since the early days of her production, she has held a unique view of women, and that is what has contributed to her perfection.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Armorer skill.",
 				"tooltip" : "Secondary Skill Bonus: Armorer",
 				"name" : "Armorer"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/arela/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/arela/spec-large.png",
 			"large" : "technocracy/heroes/arela/portrait-large.png",
 			"small" : "technocracy/heroes/arela/portrait-small.png"
 		},
-                "army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 5, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "armorer"
@@ -39,7 +44,7 @@
 				"skill" : "offence"
 			}
 		],
-		
+
 		"specialty" : {
 			"secondary" : "armorer"
 		}

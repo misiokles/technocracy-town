@@ -1,41 +1,34 @@
 {
-	"thlv6":
-	{
-		"advMapAmount" :
-		{
-			 "max" : 10,
-			 "min" : 5
+	"thlv6" : {
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"name" :
-		{
+		"name" : {
 			"plural" : "Magnetic Cyborgs",
 			"singular" : "Magnetic Cyborg"
-		},		
-		"faction": "technocracy",
+		},
+		"faction" : "technocracy",
 		"aiValue" : 1953,
 		"fightValue" : 1667,
 		"attack" : 17,
 		"defense" : 14,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1600,
 			"sulfur" : 1
 		},
-		"damage" :
-		{
-			 "min" : 21,
-			 "max" : 29
+		"damage" : {
+			"min" : 21,
+			"max" : 29
 		},
 		"speed" : 6,
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "technocracy/battle/lv6.def",
 			"map" : "technocracy/map/lv6map.def",
 			"iconSmall" : "technocracy/iconsSmall/lv6s.bmp",
 			"iconLarge" : "technocracy/iconsBig/lv6b.bmp",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1.17,
 				"attack" : 1,
 				"idle" : 10
@@ -44,127 +37,217 @@
 		"hitPoints" : 150,
 		"growth" : 1,
 		"level" : 6,
-		"upgrades":
-		[
+		"upgrades" : [
 			"thlv6up"
 		],
-		"sound" :
-		{
-			"attack": "technocracy/DALKATTK.wav",
-			"defend": "technocracy/DALKDFND.wav",
-			"killed": "technocracy/DALKKILL.wav",
-			"move": "technocracy/DALKMOVE.wav",	
-			"shoot": "technocracy/DALKSHOT.wav",			
-			"wince": "technocracy/DALKWNCE.wav"
+		"sound" : {
+			"attack" : "technocracy/DALKATTK.wav",
+			"defend" : "technocracy/DALKDFND.wav",
+			"killed" : "technocracy/DALKKILL.wav",
+			"move" : "technocracy/DALKMOVE.wav",
+			"shoot" : "technocracy/DALKSHOT.wav",
+			"wince" : "technocracy/DALKWNCE.wav"
 		},
-		"abilities" :
-		{
-			"noRetaliation" : 
-			{
+		"abilities" : {
+			"noRetaliation" : {
 				"type" : "BLOCKS_RETALIATION"
 			},
-			"robot":
-			{	
+			"robot" : {
 				"type" : "NON_LIVING"
 			},
-			"nomorale":
-			{
-				"type": "NO_MORALE"
+			"nomorale" : {
+				"type" : "NO_MORALE"
 			},
-			"mindimmunity":
-			{
+			"mindimmunity" : {
 				"type" : "MIND_IMMUNITY"
 			},
-			"fearless" :
-			{
+			"fearless" : {
 				"type" : "FEARFUL",
 				"valueType" : "AT_MOST",
 				"val" : 0
-			}				
+			}
 		},
-		"stackExperience" :
- 
-		[
+		"stackExperience" : [
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "primarySkill.attack",
 					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
+					//					"valueType" : "BASE_NUMBER"
 				},
-				"values" : [ 1, 2, 3, 4, 4, 5, 6, 7, 8, 9 ]
-			},	
-			{
-				"bonus" :
-				{
-					"subtype" : "primarySkill.defence",
-					"type" : "PRIMARY_SKILL"
-//					"valueType" : "BASE_NUMBER"
-				},
-				"values" : [ 1, 2, 2, 3, 4, 5, 6, 7, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
+					//					"valueType" : "BASE_NUMBER"
+				},
+				"values" : [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus" : {
 					"subtype" : "creatureDamageMax",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 1, 2, 3, 4, 5, 6, 7, 8, 8, 9 ]
+				"values" : [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "creatureDamageMin",
 					"type" : "CREATURE_DAMAGE"
 				},
-				"values" : [ 0, 1, 2, 3, 4, 5, 5, 6, 7, 8 ]
+				"values" : [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"valueType" : "PERCENT_TO_BASE",
 					"type" : "STACK_HEALTH"
 				},
-				"values" : [ 5, 10, 15, 20, 25, 30, 35, 40, 45, 50 ]
+				"values" : [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"type" : "STACKS_SPEED"
 				},
-				"values" : [ 0, 0, 0, 1, 1, 1, 1, 1, 1, 1]
+				"values" : [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "air",
 					"type" : "SPELL_SCHOOL_IMMUNITY"
 				},
-				"values" : [ false, false, false, false, false, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "earth",
 					"type" : "SPELL_SCHOOL_IMMUNITY"
 				},
-				"values" : [ false, false, false, false, false, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "fire",
 					"type" : "SPELL_SCHOOL_IMMUNITY"
 				},
-				"values" : [ false, false, false, false, false, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			},
 			{
-				"bonus" :
-				{
+				"bonus" : {
 					"subtype" : "water",
 					"type" : "SPELL_SCHOOL_IMMUNITY"
 				},
-				"values" : [ false, false, false, false, false, true, true, true, true, true ]
+				"values" : [
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
 			}
 		]
 	}

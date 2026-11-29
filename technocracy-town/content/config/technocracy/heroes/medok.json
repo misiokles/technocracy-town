@@ -1,39 +1,44 @@
 {
-	"medok" :
-	{
+	"medok" : {
 		"class" : "techpriest",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Medok",
 			"biography" : "Medok is an expert at spreading information, and because of his upgraded body parts, he can accelerate his army without using energy.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Mysticism skill.",
 				"tooltip" : "Secondary Skill Bonus: Receives a 5% per level bonus to Mysticism skill.",
 				"name" : "Mysticism"
 			}
-		}, 
-		"images" :
-		{
+		},
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/medok/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/medok/spec-large.png",
 			"large" : "technocracy/heroes/medok/portrait-large.png",
 			"small" : "technocracy/heroes/medok/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"haste"
 		],
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 4, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -43,7 +48,7 @@
 				"skill" : "mysticism"
 			}
 		],
-		
+
 		"specialty" : {
 			"secondary" : "mysticism"
 		}

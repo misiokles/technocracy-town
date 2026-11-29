@@ -1,47 +1,56 @@
 {
-	"geta" :
-	{
+	"geta" : {
 		"class" : "techknight",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Geta",
 			"biography" : "After joining Technocracy, Chief technician Bella helped Geta control the robots.But unfortunately, she simply couldn't find anything to learn from each other.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases the Attack and Defense skills of any Ballista by 5% for every 5 levels (rounded up).",
 				"tooltip" : "Creature Bonus: Ballista",
 				"name" : "Ballista"
 			}
 		},
-		
-		"images" :
-		{
+
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/geta/specsmall.png",
 			"specialtyLarge" : "technocracy/heroes/geta/speclarge.png",
 			"large" : "technocracy/heroes/geta/portraitlarge.png",
 			"small" : "technocracy/heroes/geta/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 4, "max" : 6 },
-			{ "creature" : "ballista",         "min" : 1, "max" : 1}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 4,
+				"max" : 6
+			},
+			{
+				"creature" : "ballista",
+				"min" : 1,
+				"max" : 1
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "artillery"
 			}
 		],
-		"specialty" : 
-		{
+		"specialty" : {
 			"creature" : "ballista",
-			"bonuses" : 
-			{
-				"ballista": {
-					"limiters" : [ { "creature" :  "ballista", "type" : "CREATURE_TYPE_LIMITER" } ],
+			"bonuses" : {
+				"ballista" : {
+					"limiters" : [
+						{
+							"creature" : "ballista",
+							"type" : "CREATURE_TYPE_LIMITER"
+						}
+					],
 					"type" : "ENEMY_DEFENCE_REDUCTION",
 					"val" : 50
 				}

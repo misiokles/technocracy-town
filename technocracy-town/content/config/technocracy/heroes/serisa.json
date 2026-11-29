@@ -1,40 +1,44 @@
 {
-	"serisa" :
-	{
+	"serisa" : {
 		"class" : "techpriest",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Serisa",
 			"biography" : "Serisa is a Kreegan devil. When she became fascinated with mechanical technology, she transformed herself into a completely different image. However, the devil's fire in her heart will never be extinguished. Some people say that Serisa is the most loyal supporter of Technocracy'.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases Speed of any Mechanical Witches or Mechanical Banshees by 1 and their Attack and Defense skills by 5% for 5 levels (rounded up)",
 				"tooltip" : "Creature Bonus: Mechanical Witches",
 				"name" : "Mechanical Witches"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/serisa/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/serisa/spec-large.png",
 			"large" : "technocracy/heroes/serisa/portrait-large.png",
 			"small" : "technocracy/heroes/serisa/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"fireball"
 		],
-                "army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 5, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" : 
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -44,8 +48,7 @@
 				"skill" : "fireMagic"
 			}
 		],
-		"specialty" : 
-		{
+		"specialty" : {
 			"creature" : "thlv5"
 		}
 	}

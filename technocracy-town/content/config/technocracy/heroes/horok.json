@@ -1,34 +1,40 @@
 {
-	"horok" : 
-	{
+	"horok" : {
 		"class" : "techknight",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Horok",
 			"biography" : "Horok was built with countless tactical data gathered from all over the world by the technicians of Technocracy. This young warrior could mimic the various tactics in the data.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Tactics skill.",
 				"tooltip" : "Secondary Skill Bonus: Tactics",
 				"name" : "Tactics"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/horok/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/horok/spec-large.png",
 			"large" : "technocracy/heroes/horok/portrait-large.png",
 			"small" : "technocracy/heroes/horok/portrait-small.png"
 		},
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv3",    "min" : 6, "max" : 6 },
-			{ "creature" : "thlv3",         "min" : 3, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 6,
+				"max" : 6
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 3,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "advanced",
 				"skill" : "tactics"
@@ -38,7 +44,7 @@
 				"skill" : "learning"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"tactics" : {

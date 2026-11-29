@@ -1,38 +1,43 @@
 {
-	"srates" : 
-	{
+	"srates" : {
 		"class" : "techpriest",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Srates",
 			"biography" : "Darius is a cyborg with new genes. He is also controlled by advanced technology like the other cyborgs, and his body filled with advanced powers makes casting spells easy.",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Intelligence skill.",
 				"tooltip" : "Secondary Skill Bonus: Intelligence",
 				"name" : "Intelligence"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/srates/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/srates/spec-large.png",
 			"large" : "technocracy/heroes/srates/portrait-large.png",
 			"small" : "technocracy/heroes/srates/portrait-small.png"
 		},
-		"spellbook" :
-		[
-			"disruptingRay"		
-                ],
-                "army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 5, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"spellbook" : [
+			"disruptingRay"
 		],
-		"skills" :
-		[
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -42,7 +47,7 @@
 				"skill" : "intelligence"
 			}
 		],
-		
+
 		"specialty" : {
 			"secondary" : "intelligence"
 		}

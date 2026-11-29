@@ -1,39 +1,44 @@
 {
-	"kelara" :
-	{
+	"kelara" : {
 		"class" : "techpriest",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Kelara",
 			"biography" : "Kelara never gave up on his eyes, even though he was blind before the transformation. But once a powerful sorcerer, he combined his eyes with electronic tools so that he could not only regain his sight, but also see things that no one else could be informed of.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Scouting skill.",
 				"tooltip" : "Secondary Skill Bonus: Scouting",
 				"name" : "Scouting"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/kelara/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/kelara/spec-large.png",
 			"large" : "technocracy/heroes/kelara/portrait-large.png",
 			"small" : "technocracy/heroes/kelara/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"quicksand"
 		],
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 4, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"

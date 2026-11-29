@@ -1,39 +1,44 @@
 {
-	"tila" : 
-	{
+	"tila" : {
 		"class" : "techpriest",
 		"female" : true,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Tila",
 			"biography" : "Tila spends a lot of time in the library, which is why she learns faster than other cyborgs. She is extremely interested in magic because her friends were killed a long time ago by the mages of the Iron Fist Dynasty.",
-			"specialty" : 
-			{
+			"specialty" : {
 				"description" : "Increases kingdom's mercury production by 1 per day.",
 				"tooltip" : "Resource Bonus: Mercury",
 				"name" : "Mercury"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/tila/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/tila/spec-large.png",
 			"large" : "technocracy/heroes/tila/portrait-large.png",
 			"small" : "technocracy/heroes/tila/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"bless"
 		],
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 5, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -43,7 +48,7 @@
 				"skill" : "learning"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"mercury" : {

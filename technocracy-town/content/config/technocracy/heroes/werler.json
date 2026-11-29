@@ -1,40 +1,44 @@
 {
-	"werler" :
-	{
+	"werler" : {
 		"class" : "techpriest",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Werler",
 			"biography" : "Werler is very smart man. This smart and greedy cyborg knows how to make more money in a short period of time.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Increases kingdom's income by 350 gold per day.",
 				"tooltip" : "+350 Gold per day",
 				"name" : "+350 Gold"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/werler/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/werler/spec-large.png",
 			"large" : "technocracy/heroes/werler/portrait-large.png",
 			"small" : "technocracy/heroes/werler/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"counterstrike"
 		],
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 5, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -44,7 +48,7 @@
 				"skill" : "estates"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"gold" : {

@@ -1,34 +1,40 @@
 {
-	"forti" :
-	{
+	"forti" : {
 		"class" : "techknight",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Forti",
 			"biography" : "Forti has been extremely maneuverable from the early stages of its manufacture. The speed and durability of this cyborg, its adaptability to the terrain, are unmatched by any other cyborg.",
-			"specialty" :
-			{
+			"specialty" : {
 				"description" : "Receives a 5% per level bonus to Logistics skill percentage.",
 				"tooltip" : "Secondary skill bonus: Logistics",
 				"name" : "Logistics"
 			}
 		},
-		"images" :
-		{
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/forti/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/forti/spec-large.png",
 			"large" : "technocracy/heroes/forti/portrait-large.png",
 			"small" : "technocracy/heroes/forti/portrait-small.png"
 		},
-        "army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2", "min" : 4, "max" : 7 },
-			{ "creature" : "thlv2", "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "pathfinding"

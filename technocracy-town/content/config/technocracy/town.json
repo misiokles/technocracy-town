@@ -2,85 +2,273 @@
 	"technocracy" : {
 		"alignment" : "neutral",
 		"boat" : "boatNecropolis",
-		"creatureBackground" : { "120px" : "technocracy/creature-bg-120px.bmp", "130px" : "technocracy/creature-bg-130px.bmp" },
+		"creatureBackground" : {
+			"120px" : "technocracy/creature-bg-120px.bmp",
+			"130px" : "technocracy/creature-bg-130px.bmp"
+		},
 		"name" : "Technocracy",
 		"nativeTerrain" : "lava",
 		"puzzleMap" : {
 			"prefix" : "technocracy/puzzle-map/",
-			"pieces" :
-			[
-				{ "x": 7, "y": 8, "index": 36 },
-				{ "x": 7, "y": 152, "index": 25 },
-				{ "x": 7, "y": 306, "index": 34 },
-				{ "x": 7, "y": 388, "index": 23 },
-				{ "x": 7, "y": 434, "index": 15 },
-				{ "x": 23, "y": 417, "index": 37 },
-				{ "x": 32, "y": 232, "index": 38 },
-				{ "x": 42, "y": 137, "index": 39 },
-				{ "x": 47, "y": 440, "index": 8 },
-				{ "x": 56, "y": 19, "index": 47 },
-				{ "x": 71, "y": 8, "index": 1 },
-				{ "x": 87, "y": 219, "index": 30 },
-				{ "x": 90, "y": 26, "index": 41 },
-				{ "x": 104, "y": 397, "index": 33 },
-				{ "x": 116, "y": 345, "index": 40 },
-				{ "x": 134, "y": 215, "index": 11 },
-				{ "x": 175, "y": 168, "index": 19 },
-				{ "x": 191, "y": 428, "index": 13 },
-				{ "x": 200, "y": 326, "index": 24 },
-				{ "x": 216, "y": 98, "index": 18 },
-				{ "x": 221, "y": 398, "index": 20 },
-				{ "x": 225, "y": 235, "index": 46 },
-				{ "x": 239, "y": 8, "index": 9 },
-				{ "x": 245, "y": 40, "index": 7 },
-				{ "x": 248, "y": 208, "index": 48 },
-				{ "x": 261, "y": 439, "index": 5 },
-				{ "x": 262, "y": 134, "index": 26 },
-				{ "x": 297, "y": 352, "index": 22 },
-				{ "x": 309, "y": 99, "index": 16 },
-				{ "x": 320, "y": 262, "index": 43 },
-				{ "x": 323, "y": 404, "index": 10 },
-				{ "x": 326, "y": 200, "index": 45 },
-				{ "x": 331, "y": 20, "index": 17 },
-				{ "x": 345, "y": 178, "index": 21 },
-				{ "x": 353, "y": 8, "index": 3 },
-				{ "x": 358, "y": 290, "index": 42 },
-				{ "x": 381, "y": 399, "index": 14 },
-				{ "x": 400, "y": 65, "index": 12 },
-				{ "x": 428, "y": 160, "index": 35 },
-				{ "x": 448, "y": 293, "index": 29 },
-				{ "x": 451, "y": 94, "index": 27 },
-				{ "x": 453, "y": 424, "index": 2 },
-				{ "x": 462, "y": 397, "index": 32 },
-				{ "x": 465, "y": 8, "index": 4 },
-				{ "x": 486, "y": 163, "index": 44 },
-				{ "x": 492, "y": 184, "index": 31 },
-				{ "x": 517, "y": 304, "index": 6 },
-				{ "x": 549, "y": 8, "index": 28 }
+			"pieces" : [
+				{
+					"x" : 7,
+					"y" : 8,
+					"index" : 36
+				},
+				{
+					"x" : 7,
+					"y" : 152,
+					"index" : 25
+				},
+				{
+					"x" : 7,
+					"y" : 306,
+					"index" : 34
+				},
+				{
+					"x" : 7,
+					"y" : 388,
+					"index" : 23
+				},
+				{
+					"x" : 7,
+					"y" : 434,
+					"index" : 15
+				},
+				{
+					"x" : 23,
+					"y" : 417,
+					"index" : 37
+				},
+				{
+					"x" : 32,
+					"y" : 232,
+					"index" : 38
+				},
+				{
+					"x" : 42,
+					"y" : 137,
+					"index" : 39
+				},
+				{
+					"x" : 47,
+					"y" : 440,
+					"index" : 8
+				},
+				{
+					"x" : 56,
+					"y" : 19,
+					"index" : 47
+				},
+				{
+					"x" : 71,
+					"y" : 8,
+					"index" : 1
+				},
+				{
+					"x" : 87,
+					"y" : 219,
+					"index" : 30
+				},
+				{
+					"x" : 90,
+					"y" : 26,
+					"index" : 41
+				},
+				{
+					"x" : 104,
+					"y" : 397,
+					"index" : 33
+				},
+				{
+					"x" : 116,
+					"y" : 345,
+					"index" : 40
+				},
+				{
+					"x" : 134,
+					"y" : 215,
+					"index" : 11
+				},
+				{
+					"x" : 175,
+					"y" : 168,
+					"index" : 19
+				},
+				{
+					"x" : 191,
+					"y" : 428,
+					"index" : 13
+				},
+				{
+					"x" : 200,
+					"y" : 326,
+					"index" : 24
+				},
+				{
+					"x" : 216,
+					"y" : 98,
+					"index" : 18
+				},
+				{
+					"x" : 221,
+					"y" : 398,
+					"index" : 20
+				},
+				{
+					"x" : 225,
+					"y" : 235,
+					"index" : 46
+				},
+				{
+					"x" : 239,
+					"y" : 8,
+					"index" : 9
+				},
+				{
+					"x" : 245,
+					"y" : 40,
+					"index" : 7
+				},
+				{
+					"x" : 248,
+					"y" : 208,
+					"index" : 48
+				},
+				{
+					"x" : 261,
+					"y" : 439,
+					"index" : 5
+				},
+				{
+					"x" : 262,
+					"y" : 134,
+					"index" : 26
+				},
+				{
+					"x" : 297,
+					"y" : 352,
+					"index" : 22
+				},
+				{
+					"x" : 309,
+					"y" : 99,
+					"index" : 16
+				},
+				{
+					"x" : 320,
+					"y" : 262,
+					"index" : 43
+				},
+				{
+					"x" : 323,
+					"y" : 404,
+					"index" : 10
+				},
+				{
+					"x" : 326,
+					"y" : 200,
+					"index" : 45
+				},
+				{
+					"x" : 331,
+					"y" : 20,
+					"index" : 17
+				},
+				{
+					"x" : 345,
+					"y" : 178,
+					"index" : 21
+				},
+				{
+					"x" : 353,
+					"y" : 8,
+					"index" : 3
+				},
+				{
+					"x" : 358,
+					"y" : 290,
+					"index" : 42
+				},
+				{
+					"x" : 381,
+					"y" : 399,
+					"index" : 14
+				},
+				{
+					"x" : 400,
+					"y" : 65,
+					"index" : 12
+				},
+				{
+					"x" : 428,
+					"y" : 160,
+					"index" : 35
+				},
+				{
+					"x" : 448,
+					"y" : 293,
+					"index" : 29
+				},
+				{
+					"x" : 451,
+					"y" : 94,
+					"index" : 27
+				},
+				{
+					"x" : 453,
+					"y" : 424,
+					"index" : 2
+				},
+				{
+					"x" : 462,
+					"y" : 397,
+					"index" : 32
+				},
+				{
+					"x" : 465,
+					"y" : 8,
+					"index" : 4
+				},
+				{
+					"x" : 486,
+					"y" : 163,
+					"index" : 44
+				},
+				{
+					"x" : 492,
+					"y" : 184,
+					"index" : 31
+				},
+				{
+					"x" : 517,
+					"y" : 304,
+					"index" : 6
+				},
+				{
+					"x" : 549,
+					"y" : 8,
+					"index" : 28
+				}
 			]
 		},
 		"town" : {
-		    "defaultTavern" : 5,
+			"defaultTavern" : 5,
 			"buildings" : {
-				"mageGuild1" :
-				{
-					
+				"mageGuild1" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 1",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"ore" : 5,
 						"gold" : 2000
 					}
 				},
-				"mageGuild2" :
-				{
-					
+				"mageGuild2" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 2",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 4,
 						"ore" : 5,
@@ -91,12 +279,10 @@
 					},
 					"upgrades" : "mageGuild1"
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 3",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"mercury" : 6,
 						"ore" : 5,
@@ -106,368 +292,387 @@
 						"gold" : 1000
 					}
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 4",
-					"cost" :
-					{
-						"wood": 5,
-                        "mercury": 8,
-                        "ore": 5,
-                        "sulfur": 8,
-                        "crystal": 8,
-                        "gems": 8,
-                        "gold": 1000
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 8,
+						"ore" : 5,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8,
+						"gold" : 1000
 					}
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"description" : "Entering the Mage Guild will allow a visiting hero to learn the spells kept within.",
 					"name" : "Mage Guild Level 5",
-					"cost" :
-					{
-						"wood": 5,
-                        "mercury": 10,
-                        "ore": 5,
-                        "sulfur": 10,
-                        "crystal": 10,
-                        "gems": 10,
-                        "gold": 1000
+					"cost" : {
+						"wood" : 5,
+						"mercury" : 10,
+						"ore" : 5,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10,
+						"gold" : 1000
 					}
 				},
-				"tavern" :
-				{
+				"tavern" : {
 					"name" : "Tavern",
 					"description" : "The Tavern increases morale for troops defending the city.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"shipyard" :
-				{
+				"shipyard" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"gold" : 2000
 					}
 				},
-				"fort" :
-				{
+				"fort" : {
 					"name" : "Fort",
 					"description" : "The Fort provides your town with defensive walls.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 20,
 						"ore" : 20,
 						"gold" : 5000
 					}
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"name" : "Citadel",
 					"description" : "Including a 50% increase to base creature growth, the Citadel adds a keep, and other terrain obstacles, to a town's defenses.",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 2500
 					}
 				},
-				"castle" :
-				{
+				"castle" : {
 					"name" : "Castle",
 					"description" : "The Castle adds two arrow towers, fortifies your town's defenses, and doubles base creature growth.",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 10,
 						"ore" : 10,
 						"gold" : 5000
 					}
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"name" : "Village Hall",
 					"description" : "The Village Hall allows you to purchase town structures and earns your kingdom 500 gold per day."
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"name" : "Town Hall",
 					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 2500
 					}
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"name" : "City Hall",
 					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 5000
 					}
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"name" : "Capitol",
 					"description" : "The Capitol earns your kingdom 4000 gold per day.",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 10000
 					}
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"name" : "Marketplace",
-			        "description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
-					"cost" :
-					{
+					"description" : "With the Marketplace, you can buy and sell resources (exchange rates increase with each Marketplace you own).",
+					"cost" : {
 						"wood" : 5,
 						"gold" : 500
 					}
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"description" : "The Resourse Silo provides you with an additional +1 mercury each day.",
 					"name" : "Resource Silo",
-					"cost" :
-					{
+					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
 					},
-					"produce": { "mercury": 1 },
-					"requires" : [ "marketplace" ]
+					"produce" : {
+						"mercury" : 1
+					},
+					"requires" : [
+						"marketplace"
+					]
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"description" : "The Blacksmith provides your armies with Ballista.",
 					"name" : "Blacksmith",
-					"cost" :
-					{
+					"cost" : {
 						"wood" : 5,
 						"gold" : 1000
 					},
 					"warMachine" : "ballista"
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"description" : "The Barracks increase the weekly output of Rookies and Captains by +10.",
 					"name" : "Barracks",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
 					"upgrades" : "dwellingLvl1",
-					"requires" : [ "allOf", ["fort"], ["dwellingLvl1"] ]
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"description" : "The Captain Barracks increase the weekly output of Rookies and Captains by +10.",
 					"name" : "Captain Barracks",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000
 					},
-					"requires" : [ "horde1" ],
+					"requires" : [
+						"horde1"
+					],
 					"upgrades" : "dwellingUpLvl1"
 				},
-				"ship" :
-				{
+				"ship" : {
 					"name" : "Shipyard",
 					"description" : "The Shipyard allows you to purchase ships."
 				},
-				"special1" : 
-				{
+				"special1" : {
 					"description" : "Spy Satellites can expand the visual range around the town",
 					"name" : "Spy Satellite",
-					"bonuses": [
-						{ "type": "SIGHT_RADIUS", "val": 15 }, // 5 base + 15 bonus = 20 tiles range
+					"bonuses" : [
+						{
+							"type" : "SIGHT_RADIUS",
+							"val" : 15
+						} // 5 base + 15 bonus = 20 tiles range
 					],
-					"cost" : 
-					{
+					"cost" : {
 						"crystal" : 5,
-                         "gold" : 1000
+						"gold" : 1000
 					},
-			        "requires" : [ "allOf", ["fort"], ["mageGuild1"] ]
-				},
-                "special2":
-                {
-                    "description": "In the Academy of Science, Technology and Magic, you can spend money to learn the magic of four factions.",
-                     "name": "Academy",
-                     "marketModes" : ["resource-skill"],
-                     "cost":
-                     {
-                         "wood" : 10,
-						"ore" : 10,
-						"gold": 5000
-                     },
-			        "requires" : [ "allOf", ["fort"], ["mageGuild1"] ]
-                },
-                "special3":
-                {
-                   "description": "The Drilling Platform provides you with an additional 1 Sulfur per day.",
-                    "name": "Drilling Platform",
-                    "cost":
-                    {
-                        "wood": 5,
-                        "ore": 5,
-                        "gold": 5000
-                    },
-				       "produce":
-				    {
-			           "sulfur":1
-					}
-				},
-				"grail" :
-				{
-					"description" : "The Fallen Factory increases weekly creature generation by 50 percent, adds 5000 gold per day. All spells can be cast in advanced level at least.",
-					"name" : "Fallen Factory",
-					"bonuses": [
-						{ "type": "STACKS_SPEED", "val": 1, "propagator": "PLAYER" } 						
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild1"
+						]
 					]
 				},
-				"dwellingLvl1" :
-				{
+				"special2" : {
+					"description" : "In the Academy of Science, Technology and Magic, you can spend money to learn the magic of four factions.",
+					"name" : "Academy",
+					"marketModes" : [
+						"resource-skill"
+					],
+					"cost" : {
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"mageGuild1"
+						]
+					]
+				},
+				"special3" : {
+					"description" : "The Drilling Platform provides you with an additional 1 Sulfur per day.",
+					"name" : "Drilling Platform",
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"produce" : {
+						"sulfur" : 1
+					}
+				},
+				"grail" : {
+					"description" : "The Fallen Factory increases weekly creature generation by 50 percent, adds 5000 gold per day. All spells can be cast in advanced level at least.",
+					"name" : "Fallen Factory",
+					"bonuses" : [
+						{
+							"type" : "STACKS_SPEED",
+							"val" : 1,
+							"propagator" : "PLAYER"
+						}
+					]
+				},
+				"dwellingLvl1" : {
 					"description" : "The Mercenary Base allows you to recruit Rookies.",
 					"name" : "Mercenary Base",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1000,
 						"ore" : 5,
 						"wood" : 5
 					},
-					"requires" : [ "fort" ]
+					"requires" : [
+						"fort"
+					]
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"description" : "The Firearms Foundry allows you to recruit Laborers.",
 					"name" : "Firearms Foundry",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1500,
 						"ore" : 5
 					},
-					"requires" : ["allOf", ["fort"], ["blacksmith"] ]
+					"requires" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"description" : "The Workshop allows you to recruit Cyborgs.",
 					"name" : "Workshop",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1500,
 						"ore" : 5
 					},
-					"requires" : ["allOf", ["blacksmith"], ["dwellingLvl1"] ]
+					"requires" : [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"description" : "The Technician Tower allows you to recruit Technicians",
 					"name" : "Technician Tower",
-					"cost" : 
-					{
-                        "gold": 2000,
+					"cost" : {
+						"gold" : 2000,
 						"ore" : 10
 					},
-					"requires" : [ "dwellingLvl3" ]
+					"requires" : [
+						"dwellingLvl3"
+					]
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"description" : "The Institute of Genetics allows you to recruit Mechanical Witches",
 					"name" : "Institute of Genetics",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 4000,
 						"ore" : 5,
-						"mercury": 1
+						"mercury" : 1
 					},
-					"requires" : [ "allOf", ["dwellingLvl1"], ["dwellingLvl2"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					]
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"description" : "The Technology Guild allows you to recruit Magnetic Cyborgs",
 					"name" : "Technology Guild",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000,
-						"wood": 5,
+						"wood" : 5,
 						"ore" : 5,
-						"gems": 5,
-						"mercury": 15
+						"gems" : 5,
+						"mercury" : 15
 					},
-					"requires" : [ "allOf", ["dwellingLvl3"], ["dwellingLvl5"] ]
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"description" : "The Temple of Technology allows you to recruit Fearless Fighters",
 					"name" : "Temple of Technology",
-					"cost" : 
-					{
-						"gold": 10000,
-						"wood": 10,
+					"cost" : {
+						"gold" : 10000,
+						"wood" : 10,
 						"ore" : 10,
 						"mercury" : 20
 					},
-					"requires" : [ "allOf", ["mageGuild1"], ["dwellingLvl6"] ]
+					"requires" : [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl6"
+						]
+					]
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"description" : "The Advanced Mercenary Base allows you to recruit Captains",
 					"name" : "Adv. Mercenary Base",
-					"cost" :
-					{
+					"cost" : {
 						"gold" : 1000
 					},
 					//"requires" : [ "tavern" ],
 					"upgrades" : "dwellingLvl1"
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"description" : "The Advanced Firearms Foundry allows you to recruit Overseers",
 					"name" : "Adv. Firearms Foundry",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 1200,
 						"wood" : 2,
-						"ore": 2,
-						"mercury": 2
+						"ore" : 2,
+						"mercury" : 2
 					},
 					"upgrades" : "dwellingLvl2"
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"description" : "The Advanced Workshop allows you to recruit Cyborg Makers",
 					"name" : "Advanced Workshop",
-                    "cost":
-                     {
-                        "gold": 2000,
-                        "ore": 5,
-                        "mercury": 5
-                     },
-                    //"requires" : [ "dwellingUpLvl1" ],
+					"cost" : {
+						"gold" : 2000,
+						"ore" : 5,
+						"mercury" : 5
+					},
+					//"requires" : [ "dwellingUpLvl1" ],
 					"upgrades" : "dwellingLvl3"
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"description" : "The Advanced Technician Tower allows you to recruit Engineers",
 					"name" : "Adv. Technician Tower",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 2000,
-						"ore": 5
+						"ore" : 5
 					},
 					"upgrades" : "dwellingLvl4"
 				},
-				"dwellingUpLvl5" :
-				{
-				      "description" : "The Advanced Institute of Genetics allows you to recruit Mechanical Banshees",
+				"dwellingUpLvl5" : {
+					"description" : "The Advanced Institute of Genetics allows you to recruit Mechanical Banshees",
 					"name" : "Adv. Institute of Genetics",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 3000,
 						"ore" : 5,
 						"mercury" : 1
@@ -475,144 +680,221 @@
 					//"requires" : [ "dwellingUpLvl4" ],
 					"upgrades" : "dwellingLvl5"
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"description" : "The Advanced Technology Guild allows you to recruit Nuclear Cyborgs",
 					"name" : "Adv. Technology Guild",
-					"cost" : 
-					{
+					"cost" : {
 						"gold" : 5000,
 						"gems" : 3,
-						"sulfur": 3,
-						"crystal": 3,
-						"mercury": 10
+						"sulfur" : 3,
+						"crystal" : 3,
+						"mercury" : 10
 					},
 					"upgrades" : "dwellingLvl6"
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"description" : "The Temple of Advanced Technology allows you to recruit Immortal Guardians",
 					"name" : "The Temple of Adv. Technology",
-					"cost" : 
-					{
-						"gold": 15000,
-						"wood": 10,
+					"cost" : {
+						"gold" : 15000,
+						"wood" : 10,
 						"ore" : 20,
 						"mercury" : 20
 					},
 					//"requires" : [ "mageGuild3" ],
 					"upgrades" : "dwellingLvl7"
-				}				
+				}
 			},
 			"buildingsIcons" : "technocracy/town-hall.def",
 			"creatures" : [
-				["thlv1", "thlv1up"],
-				["thlv2", "thlv2up"],
-				["thlv3", "thlv3up"],
-				["thlv4", "thlv4up"],
-				["thlv5", "thlv5up"],
-				["thlv6", "thlv6up"],
-				["thlv7", "thlv7up"]
+				[
+					"thlv1",
+					"thlv1up"
+				],
+				[
+					"thlv2",
+					"thlv2up"
+				],
+				[
+					"thlv3",
+					"thlv3up"
+				],
+				[
+					"thlv4",
+					"thlv4up"
+				],
+				[
+					"thlv5",
+					"thlv5up"
+				],
+				[
+					"thlv6",
+					"thlv6up"
+				],
+				[
+					"thlv7",
+					"thlv7up"
+				]
 			],
 			"guildBackground" : "TPMAGE.bmp",
 			"guildSpells" : {
-				"bless"          : 0,
-				"bloodlust"      : 0,
-				"cure"           : 4,
-				"curse"          : 20,
-				"dispel"         : 12,
-				"haste"          : 0,
-				"magicArrow"     : 25,
-				"protectAir"     : 5,
-				"protectFire"    : 3,
-				"shield"         : 0,
-				"slow"           : 20,
-				"stoneSkin"      : 0,
-				"summonBoat"     : 5,
-				"viewAir"        : 3,
-				"viewEarth"      : 3,
+				"bless" : 0,
+				"bloodlust" : 0,
+				"cure" : 4,
+				"curse" : 20,
+				"dispel" : 12,
+				"haste" : 0,
+				"magicArrow" : 25,
+				"protectAir" : 5,
+				"protectFire" : 3,
+				"shield" : 0,
+				"slow" : 20,
+				"stoneSkin" : 0,
+				"summonBoat" : 5,
+				"viewAir" : 3,
+				"viewEarth" : 3,
 
-				"disguise"       : 0,
-				"disruptingRay"  : 25,
-				"fireWall"       : 0,
-				"fortune"        : 0,
-				"iceBolt"        : 10,
-				"lightningBolt"  : 35,
-				"precision"      : 0,
-				"quicksand"      : 10,
+				"disguise" : 0,
+				"disruptingRay" : 25,
+				"fireWall" : 0,
+				"fortune" : 0,
+				"iceBolt" : 10,
+				"lightningBolt" : 35,
+				"precision" : 0,
+				"quicksand" : 10,
 				"removeObstacle" : 6,
-				"scuttleBoat"    : 4,
-				"visions"        : 0,
-				"weakness"       : 10,
-                "airShield"      : 2,
-				"antiMagic"      : 20,
-				"earthquake"     : 2,
-				"fireball"       : 2,
-				"forceField"     : 4,
-				"forgetfulness"  : 10,
-				"frostRing"      : 10,
-				"hypnotize"      : 30,
-				"landMine"       : 4,
-				"mirth"          : 0,
-				"misfortune"     : 10,
-				"protectEarth"   : 2,
-				"protectWater"   : 2,
-				"teleport"       : 2,
+				"scuttleBoat" : 4,
+				"visions" : 0,
+				"weakness" : 10,
+				"airShield" : 2,
+				"antiMagic" : 20,
+				"earthquake" : 2,
+				"fireball" : 2,
+				"forceField" : 4,
+				"forgetfulness" : 10,
+				"frostRing" : 10,
+				"hypnotize" : 30,
+				"landMine" : 4,
+				"mirth" : 0,
+				"misfortune" : 10,
+				"protectEarth" : 2,
+				"protectWater" : 2,
+				"teleport" : 2,
 
-				"berserk"        : 30,
+				"berserk" : 30,
 				"chainLightning" : 10,
-				"clone"          : 0,
-				"counterstrike"  : 0,
-				"fireShield"     : 0,
-				"frenzy"         : 0,
-				"inferno"        : 5,
-				"meteorShower"   : 5,
-				"prayer"         : 0,
-				"resurrection"   : 5,
-				"slayer"         : 5,
-				"sorrow"         : 5,
-				"townPortal"     : 15,
-				"waterWalk"      : 5,
+				"clone" : 0,
+				"counterstrike" : 0,
+				"fireShield" : 0,
+				"frenzy" : 0,
+				"inferno" : 5,
+				"meteorShower" : 5,
+				"prayer" : 0,
+				"resurrection" : 5,
+				"slayer" : 5,
+				"sorrow" : 5,
+				"townPortal" : 15,
+				"waterWalk" : 5,
 
-				"airElemental"   : 4,
-				"dimensionDoor"  : 15,
+				"airElemental" : 4,
+				"dimensionDoor" : 15,
 				"earthElemental" : 10,
-				"fireElemental"  : 10,
-				"fly"            : 15,
-				"implosion"      : 15,
-				"magicMirror"    : 15,
-				"sacrifice"      : 11,
+				"fireElemental" : 10,
+				"fly" : 15,
+				"implosion" : 15,
+				"magicMirror" : 15,
+				"sacrifice" : 11,
 				"waterElemental" : 5
 			},
 			"guildWindow" : "technocracy/town-screen/TPFGMAGE.bmp",
 			"hallBackground" : "TPTHBKDG",
-			"horde" : [ 0, 2 ],
+			"horde" : [
+				0,
+				2
+			],
 			"icons" : {
 				"village" : {
-			"normal" : {"small" : "technocracy/icons/hall-small.bmp",         "large" : "technocracy/icons/hall-big.bmp" },
-			"built"  : {"small" : "technocracy/icons/hall-builded-small.bmp", "large" : "technocracy/icons/hall-builded-big.bmp" }
+					"normal" : {
+						"small" : "technocracy/icons/hall-small.bmp",
+						"large" : "technocracy/icons/hall-big.bmp"
+					},
+					"built" : {
+						"small" : "technocracy/icons/hall-builded-small.bmp",
+						"large" : "technocracy/icons/hall-builded-big.bmp"
+					}
 				},
 				"fort" : {
-					"normal" : {"small" : "technocracy/icons/fort-small.bmp", "large" : "technocracy/icons/fort-big.bmp" },
-					"built"  : {"small" : "technocracy/icons/fort-builded-small.bmp", "large" : "technocracy/icons/fort-builded-big.bmp" }
+					"normal" : {
+						"small" : "technocracy/icons/fort-small.bmp",
+						"large" : "technocracy/icons/fort-big.bmp"
+					},
+					"built" : {
+						"small" : "technocracy/icons/fort-builded-small.bmp",
+						"large" : "technocracy/icons/fort-builded-big.bmp"
+					}
 				}
 			},
 			"mapObject" : {
 				"filters" : {
-					"castle" : [ "allOf", [ "castle" ], [ "noneOf", [ "capitol" ] ] ],
-					"citadel" : [ "allOf", [ "citadel" ], [ "noneOf", [ "castle" ] ] ],
-					"fort" : [ "allOf", [ "fort" ], [ "noneOf", [ "citadel" ] ] ]
+					"castle" : [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					],
+					"citadel" : [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"fort" : [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					]
 				},
 				"templates" : {
-					"capitol" : { "animation" : "technocracy/map/capitol.def" },
-					"castle"  : { "animation" : "technocracy/map/castle.def" },
-					"citadel" : { "animation" : "technocracy/map/citadel.def" },
-					"fort"    : { "animation" : "technocracy/map/fort.def" },
-					"village" : { "animation" : "technocracy/map/village.def" }
+					"capitol" : {
+						"animation" : "technocracy/map/capitol.def"
+					},
+					"castle" : {
+						"animation" : "technocracy/map/castle.def"
+					},
+					"citadel" : {
+						"animation" : "technocracy/map/citadel.def"
+					},
+					"fort" : {
+						"animation" : "technocracy/map/fort.def"
+					},
+					"village" : {
+						"animation" : "technocracy/map/village.def"
+					}
 				}
 			},
 			"mageGuild" : 5,
-			"musicTheme" : ["music/factions/BastilleTown"],
+			"musicTheme" : [
+				"music/factions/BastilleTown"
+			],
 			"names" : [
 				"Steel Castle",
 				"Disas",
@@ -637,55 +919,105 @@
 				"imagePrefix" : "technocracy/siege/SgFG",
 				"towerIconSmall" : "technocracy/icons/towerSmall",
 				"towerIconLarge" : "technocracy/icons/towerLarge",
-				"gate" :
-				{
-					"arch" : { "x" : 486, "y" : 232 },
-					"gate" : { "x" : 408, "y" : 254 }
-				},
-				"moat" :
-				{
-					"bank" : { "x" : 407, "y" : 80 },
-					"moat" : { "x" : 407, "y" : 80 }
-				},
-				"static" :
-				{
-					"background" : { "x" : 600, "y" : 50 },
-					"bottom" : { "x" : 509, "y" : 346 },
-					"top" : { "x" : 490, "y" : 97 }
-				},
-				"towers" :
-				{
-					"bottom" :
-					{
-						"battlement" : { "x" : 608, "y" : 505 },
-						"creature" : { "x" : 382, "y" : 308 },
-						"tower" : { "x" : 608, "y" : 505 }
+				"gate" : {
+					"arch" : {
+						"x" : 486,
+						"y" : 232
 					},
-					"keep" :
-					{
-						"battlement" : { "x" : 736, "y" : 159 },
-						"creature" : { "x" : 529, "y" : -42 },
-						"tower" : { "x" : 736, "y" : 159 }
-					},
-					"top" :
-					{
-						"battlement" : { "x" : 576, "y" : 28 },
-						"creature" : { "x" : 341, "y" : -162 },
-						"tower" : { "x" : 576, "y" : 28 }
+					"gate" : {
+						"x" : 408,
+						"y" : 254
 					}
 				},
-				"walls" :
-				{
-					"bottom" : { "x" : 509, "y" : 346 },
-					"bottomMid" : { "x" : 468, "y" : 299 },
-					"upper" : { "x" : 521, "y" : 41 },
-					"upperMid" : { "x" : 471, "y" : 147 }
+				"moat" : {
+					"bank" : {
+						"x" : 407,
+						"y" : 80
+					},
+					"moat" : {
+						"x" : 407,
+						"y" : 80
+					}
+				},
+				"static" : {
+					"background" : {
+						"x" : 600,
+						"y" : 50
+					},
+					"bottom" : {
+						"x" : 509,
+						"y" : 346
+					},
+					"top" : {
+						"x" : 490,
+						"y" : 97
+					}
+				},
+				"towers" : {
+					"bottom" : {
+						"battlement" : {
+							"x" : 608,
+							"y" : 505
+						},
+						"creature" : {
+							"x" : 382,
+							"y" : 308
+						},
+						"tower" : {
+							"x" : 608,
+							"y" : 505
+						}
+					},
+					"keep" : {
+						"battlement" : {
+							"x" : 736,
+							"y" : 159
+						},
+						"creature" : {
+							"x" : 529,
+							"y" : -42
+						},
+						"tower" : {
+							"x" : 736,
+							"y" : 159
+						}
+					},
+					"top" : {
+						"battlement" : {
+							"x" : 576,
+							"y" : 28
+						},
+						"creature" : {
+							"x" : 341,
+							"y" : -162
+						},
+						"tower" : {
+							"x" : 576,
+							"y" : 28
+						}
+					}
+				},
+				"walls" : {
+					"bottom" : {
+						"x" : 509,
+						"y" : 346
+					},
+					"bottomMid" : {
+						"x" : 468,
+						"y" : 299
+					},
+					"upper" : {
+						"x" : 521,
+						"y" : 41
+					},
+					"upperMid" : {
+						"x" : 471,
+						"y" : 147
+					}
 				}
 			},
-			"structures" :
-                                 {
-				"mageGuild1" :
-				{
+			"structures" : {
+				"mageGuild1" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGmage",
 					"area" : "technocracy/town-screen/buildings-area/TZFGmage",
 					"border" : "technocracy/town-screen/buildings-border/TOFGmage",
@@ -693,8 +1025,7 @@
 					"y" : 0,
 					"z" : -1
 				},
-				"mageGuild2" :
-				{
+				"mageGuild2" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGmag2",
 					"area" : "technocracy/town-screen/buildings-area/TZFGmag2",
 					"border" : "technocracy/town-screen/buildings-border/TOFGmag2",
@@ -702,8 +1033,7 @@
 					"y" : 0,
 					"z" : -1
 				},
-				"mageGuild3" :
-				{
+				"mageGuild3" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGmag3",
 					"area" : "technocracy/town-screen/buildings-area/TZFGmag3",
 					"border" : "technocracy/town-screen/buildings-border/TOFGmag3",
@@ -711,8 +1041,7 @@
 					"y" : 0,
 					"z" : -1
 				},
-				"mageGuild4" :
-				{
+				"mageGuild4" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGmag4",
 					"area" : "technocracy/town-screen/buildings-area/TZFGmag4",
 					"border" : "technocracy/town-screen/buildings-border/TOFGmag4",
@@ -720,17 +1049,15 @@
 					"y" : 0,
 					"z" : -1
 				},
-				"mageGuild5" :
-				{
+				"mageGuild5" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGmag5",
 					"area" : "technocracy/town-screen/buildings-area/TZFGmag5",
 					"border" : "technocracy/town-screen/buildings-border/TOFGmag5",
 					"x" : 0,
 					"y" : 0,
 					"z" : -1
-				},	
-				"tavern" :
-				{
+				},
+				"tavern" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGTVRN",
 					"area" : "technocracy/town-screen/buildings-area/TZFGTVRN",
 					"border" : "technocracy/town-screen/buildings-border/TOFGTVRN",
@@ -738,88 +1065,77 @@
 					"y" : 0,
 					"z" : -1
 				},
-				"fort" :
-				{
+				"fort" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGCSTL",
 					"area" : "technocracy/town-screen/buildings-area/TZFGCSTL",
 					"border" : "technocracy/town-screen/buildings-border/TOFGCSTL",
 					"x" : 0,
 					"y" : 0
 				},
-				"citadel" :
-				{
+				"citadel" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGCAS2",
 					"area" : "technocracy/town-screen/buildings-area/TZFGCAS2",
 					"border" : "technocracy/town-screen/buildings-border/TOFGCAS2",
 					"x" : 0,
 					"y" : 0
 				},
-				"castle" :
-				{
+				"castle" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGCAS3",
 					"area" : "technocracy/town-screen/buildings-area/TZFGCAS3",
 					"border" : "technocracy/town-screen/buildings-border/TOFGCAS3",
 					"x" : 0,
 					"y" : 0
 				},
-				"villageHall" :
-				{
+				"villageHall" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGhall",
 					"area" : "technocracy/town-screen/buildings-area/TZFGhall",
 					"border" : "technocracy/town-screen/buildings-border/TOFGhall",
 					"x" : 0,
 					"y" : 0
 				},
-				"townHall" :
-				{
+				"townHall" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGhal2",
 					"area" : "technocracy/town-screen/buildings-area/TZFGhal2",
 					"border" : "technocracy/town-screen/buildings-border/TOFGhal2",
 					"x" : 0,
 					"y" : 0
 				},
-				"cityHall" :
-				{
+				"cityHall" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGhal3",
 					"area" : "technocracy/town-screen/buildings-area/TZFGhal3",
 					"border" : "technocracy/town-screen/buildings-border/TOFGhal3",
 					"x" : 0,
 					"y" : 0
 				},
-				"capitol" :
-				{
+				"capitol" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGhal4",
 					"area" : "technocracy/town-screen/buildings-area/TZFGhal4",
 					"border" : "technocracy/town-screen/buildings-border/TOFGhal4",
 					"x" : 0,
 					"y" : 0
 				},
-				"marketplace" :
-				{
+				"marketplace" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGmark",
 					"area" : "technocracy/town-screen/buildings-area/TZFGmark",
 					"border" : "technocracy/town-screen/buildings-border/TOFGmark",
 					"x" : 0,
 					"y" : 0
 				},
-				"resourceSilo" :
-				{
+				"resourceSilo" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGsilo",
 					"area" : "technocracy/town-screen/buildings-area/TZFGsilo",
 					"border" : "technocracy/town-screen/buildings-border/TOFGsilo",
 					"x" : 0,
 					"y" : 0
 				},
-				"blacksmith" :
-				{
+				"blacksmith" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGBLAK",
 					"area" : "technocracy/town-screen/buildings-area/TZFGBLAK",
 					"border" : "technocracy/town-screen/buildings-border/TOFGBLAK",
 					"x" : 0,
 					"y" : 0
 				},
-				"horde1" :
-				{
+				"horde1" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGHRD0",
 					"area" : "technocracy/town-screen/buildings-area/TZFGHRD0",
 					"border" : "technocracy/town-screen/buildings-border/TOFGHRD0",
@@ -828,8 +1144,7 @@
 					"z" : 2,
 					"hidden" : true
 				},
-				"horde1Upgr" :
-				{
+				"horde1Upgr" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGHRD1",
 					"area" : "technocracy/town-screen/buildings-area/TZFGHRD1",
 					"border" : "technocracy/town-screen/buildings-border/TOFGHRD1",
@@ -838,8 +1153,7 @@
 					"z" : 2,
 					"hidden" : true
 				},
-				"special1" : 
-				{
+				"special1" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGSpe2",
 					"area" : "technocracy/town-screen/buildings-area/TZFGSpe2",
 					"border" : "technocracy/town-screen/buildings-border/TOFGSpe2",
@@ -847,26 +1161,23 @@
 					"y" : 0,
 					"z" : -1
 				},
-                               "special2":
-                                {
-                                      "animation": "technocracy/town-screen/buildings/TBFGSPEC",
-                                      "area": "technocracy/town-screen/buildings-area/TZFGSPEC",
-                                      "border": "technocracy/town-screen/buildings-border/TOFGSPEC",
-                                       "x": 0,
-                                       "y": 0,
-                                       "z": -1
-                               },
-                             "special3":
-                               {
-                                      "animation": "technocracy/town-screen/buildings/TBFGSpe3",
-                                      "area": "technocracy/town-screen/buildings-area/TZFGSpe3",
-                                      "border": "technocracy/town-screen/buildings-border/TOFGSpe3",
-                                      "x": 0,
-                                      "y": 0,
-                                      "z": -1
-                               },
-                            "shipyard" :
-				{
+				"special2" : {
+					"animation" : "technocracy/town-screen/buildings/TBFGSPEC",
+					"area" : "technocracy/town-screen/buildings-area/TZFGSPEC",
+					"border" : "technocracy/town-screen/buildings-border/TOFGSPEC",
+					"x" : 0,
+					"y" : 0,
+					"z" : -1
+				},
+				"special3" : {
+					"animation" : "technocracy/town-screen/buildings/TBFGSpe3",
+					"area" : "technocracy/town-screen/buildings-area/TZFGSpe3",
+					"border" : "technocracy/town-screen/buildings-border/TOFGSpe3",
+					"x" : 0,
+					"y" : 0,
+					"z" : -1
+				},
+				"shipyard" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdock",
 					"area" : "technocracy/town-screen/buildings-area/TZFGDock",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdock",
@@ -875,8 +1186,7 @@
 					"z" : 2,
 					"hidden" : true
 				},
-				"ship" :
-				{
+				"ship" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGBOAT",
 					"area" : "technocracy/town-screen/buildings-area/TZFGBOAT",
 					"border" : "technocracy/town-screen/buildings-border/TOFGBOAT",
@@ -884,17 +1194,15 @@
 					"y" : 0,
 					"z" : 2,
 					"hidden" : true
-				},			
-				"grail" :
-				{
+				},
+				"grail" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGHoly",
 					"area" : "technocracy/town-screen/buildings-area/TZFGHoly",
 					"border" : "technocracy/town-screen/buildings-border/TOFGHoly",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingLvl1" :
-				{
+				"dwellingLvl1" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_0",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_0",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_0",
@@ -902,56 +1210,49 @@
 					"y" : 0,
 					"z" : 1
 				},
-				"dwellingLvl2" :
-				{
+				"dwellingLvl2" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_1",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_1",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_1",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingLvl3" :
-				{
+				"dwellingLvl3" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_2",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_2",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_2",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingLvl4" :
-				{
+				"dwellingLvl4" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_3",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_3",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_3",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingLvl5" :
-				{
+				"dwellingLvl5" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_4",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_4",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_4",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingLvl6" :
-				{
+				"dwellingLvl6" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_5",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_5",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_5",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingLvl7" :
-				{
+				"dwellingLvl7" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGdw_6",
 					"area" : "technocracy/town-screen/buildings-area/TZFGdw_6",
 					"border" : "technocracy/town-screen/buildings-border/TOFGdw_6",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingUpLvl1" :
-				{
+				"dwellingUpLvl1" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_0",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_0",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_0",
@@ -959,86 +1260,134 @@
 					"y" : 0,
 					"z" : 1
 				},
-				"dwellingUpLvl2" :
-				{
+				"dwellingUpLvl2" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_1",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_1",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_1",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingUpLvl3" :
-				{
+				"dwellingUpLvl3" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_2",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_2",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_2",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingUpLvl4" :
-				{
+				"dwellingUpLvl4" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_3",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_3",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_3",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingUpLvl5" :
-				{
+				"dwellingUpLvl5" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_4",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_4",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_4",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingUpLvl6" :
-				{
+				"dwellingUpLvl6" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_5",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_5",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_5",
 					"x" : 0,
 					"y" : 0
 				},
-				"dwellingUpLvl7" :
-				{
+				"dwellingUpLvl7" : {
 					"animation" : "technocracy/town-screen/buildings/TBFGup_6",
 					"area" : "technocracy/town-screen/buildings-area/TZFGup_6",
 					"border" : "technocracy/town-screen/buildings-border/TOFGup_6",
 					"x" : 0,
 					"y" : 0
-				},
+				}
 			},
-		"tavernVideo" : "TAVERN.BIK",
-		"townBackground" : "technocracy/town-screen/TPFGBACK.bmp",
-		"moatAbility":"technocracyMoat",
-		"hallSlots" : [
+			"tavernVideo" : "TAVERN.BIK",
+			"townBackground" : "technocracy/town-screen/TPFGBACK.bmp",
+			"moatAbility" : "technocracyMoat",
+			"hallSlots" : [
 				[
-					[ "villageHall", "townHall", "cityHall", "capitol" ],
-					[ "fort", "citadel", "castle" ],
-					[ "tavern" ],
-					[ "blacksmith" ]
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
 				],
 				[
-					[ "marketplace", "resourceSilo" ],
-          [ "mageGuild1", "mageGuild2", "mageGuild3", "mageGuild4", "mageGuild5" ],
-          [ "shipyard" ],
-					[ "special1" ]
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"shipyard"
+					],
+					[
+						"special1"
+					]
 				],
 				[
-          [ "special2" ],
-            [ "special3" ],
-			    	[ "horde1", "horde1Upgr" ]
+					[
+						"special2"
+					],
+					[
+						"special3"
+					],
+					[
+						"horde1",
+						"horde1Upgr"
+					]
 				],
 				[
-					[ "dwellingLvl1", "dwellingUpLvl1" ],
-					[ "dwellingLvl2", "dwellingUpLvl2" ],
-					[ "dwellingLvl3", "dwellingUpLvl3" ],
-					[ "dwellingLvl4", "dwellingUpLvl4" ]
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4"
+					]
 				],
 				[
-					[ "dwellingLvl5", "dwellingUpLvl5" ],
-					[ "dwellingLvl6", "dwellingUpLvl6" ],
-					[ "dwellingLvl7", "dwellingUpLvl7" ]
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					]
 				]
 			]
 		}

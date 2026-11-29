@@ -1,40 +1,44 @@
 {
-	"ronet" : 
-	{
+	"ronet" : {
 		"class" : "techpriest",
 		"female" : false,
-		"texts" :
-		{
+		"texts" : {
 			"name" : "Ronet",
-			"biography" : "Ronet used to be a killer leader. When he was on vacation he was shot in the face with a horrible plasma infection and now he no longer looks like a human.", 
-			"specialty" :
-			{
+			"biography" : "Ronet used to be a killer leader. When he was on vacation he was shot in the face with a horrible plasma infection and now he no longer looks like a human.",
+			"specialty" : {
 				"description" : "Casts Weakness with increased effect, based on hero level compared to the level of the target unit (the bonus is greater when used on weaker units.)",
 				"tooltip" : "Spell Bonus: Weakness",
 				"name" : "Weakness"
 			}
 		},
-		"images" :
-		{
-			
+		"images" : {
 			"specialtySmall" : "technocracy/heroes/ronet/spec-small.png",
 			"specialtyLarge" : "technocracy/heroes/ronet/spec-large.png",
 			"large" : "technocracy/heroes/ronet/portrait-large.png",
 			"small" : "technocracy/heroes/ronet/portrait-small.png"
 		},
 
-		"spellbook" :
-		[
+		"spellbook" : [
 			"weakness"
 		],
-		"army" :
-		[
-			{ "creature" : "thlv1", "min" : 15, "max" : 25 },
-			{ "creature" : "thlv2",    "min" : 4, "max" : 7 },
-			{ "creature" : "thlv3",         "min" : 2, "max" : 3}
+		"army" : [
+			{
+				"creature" : "thlv1",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "thlv2",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "thlv3",
+				"min" : 2,
+				"max" : 3
+			}
 		],
-		"skills" :
-		[
+		"skills" : [
 			{
 				"level" : "basic",
 				"skill" : "wisdom"
@@ -44,7 +48,7 @@
 				"skill" : "sorcery"
 			}
 		],
-		
+
 		"specialty" : {
 			"bonuses" : {
 				"weakness" : {

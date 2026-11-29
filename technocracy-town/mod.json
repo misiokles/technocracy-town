@@ -4,36 +4,48 @@
 	"author" : "FF Team, mod : Turbanellos",
 	"contact" : "http://forum.vcmi.eu/index.php",
 	"version" : "0.31",
-	"modType" : "Town",	
-	"language": "english",
-	"english": {
-		"name": "Technocracy Town",
-		"description": "New town made by Turbanellos, The Forgotten Fields"
+	"modType" : "Town",
+	"language" : "english",
+	"english" : {
+		"name" : "Technocracy Town",
+		"description" : "New town made by Turbanellos, The Forgotten Fields"
 	},
-	"chinese": {
-		"name": "机械",
-		"description": "Turbanellos制作的新城镇，来自迷失领域模组。"
+	"chinese" : {
+		"name" : "机械",
+		"description" : "Turbanellos制作的新城镇，来自迷失领域模组。"
 	},
-    "factions" : [ "config/technocracy/town" ],
-	"compatibility" :
-	{
+	"factions" : [
+		"config/technocracy/town"
+	],
+	"compatibility" : {
 		"min" : "1.7"
 	},
-	"changelog" :
-	{
+	"changelog" : {
 		"0.31" : [
 			"VCMI 1.8 JSON migration: Migrated Death Stare to COMBAT_EVENT_TRIGGER definitions.",
 			"Migrated Fearless to FEARFUL with AT_MOST 0."
 		],
-		"0.30"   : [ "Works with vcmi-1.7" ],
-		"0.22"   : [ "Synchronize the names of external dwellings with creature dwellings in town to avoid confusion.", "Typos" ],
-		"0.21"   : [ "English version" ],
-		"0.20"   : [ "Update to vcmi-1.6 format" ],
-		"0.11"   : [ "Update to vcmi-1.4 format" ],
-		"0.10"   : [ "Initial release" ]
-	},		
-	"creatures" :
-	[
+		"0.30" : [
+			"Works with vcmi-1.7"
+		],
+		"0.22" : [
+			"Synchronize the names of external dwellings with creature dwellings in town to avoid confusion.",
+			"Typos"
+		],
+		"0.21" : [
+			"English version"
+		],
+		"0.20" : [
+			"Update to vcmi-1.6 format"
+		],
+		"0.11" : [
+			"Update to vcmi-1.4 format"
+		],
+		"0.10" : [
+			"Initial release"
+		]
+	},
+	"creatures" : [
 		"config/technocracy/creatures/lv1.json",
 		"config/technocracy/creatures/lv1up.json",
 		"config/technocracy/creatures/lv2.json",
@@ -50,18 +62,16 @@
 		"config/technocracy/creatures/lv7.json",
 		"config/technocracy/creatures/lv7up.json"
 	],
-	
-	"heroClasses" :
-	[
+
+	"heroClasses" : [
 		"config/technocracy/classes/techknight.json",
 		"config/technocracy/classes/techpriest.json"
 	],
 
-	"heroes" :
-	[
+	"heroes" : [
 		"config/technocracy/heroes/anakis.json",
-        "config/technocracy/heroes/arela.json",
-        "config/technocracy/heroes/bella.json",
+		"config/technocracy/heroes/arela.json",
+		"config/technocracy/heroes/bella.json",
 		"config/technocracy/heroes/falok.json",
 		"config/technocracy/heroes/forti.json",
 		"config/technocracy/heroes/geron.json",
@@ -75,14 +85,12 @@
 		"config/technocracy/heroes/srates.json",
 		"config/technocracy/heroes/tila.json",
 		"config/technocracy/heroes/werler.json",
-		"config/technocracy/heroes/zeon.json"		
+		"config/technocracy/heroes/zeon.json"
 	],
-    "objects" :
-    [ 
-         "config/technocracy/dwellings"
+	"objects" : [
+		"config/technocracy/dwellings"
 	],
-	"spells" : 
-	[ 
-		"config/technocracy/spells/moat.json" 
+	"spells" : [
+		"config/technocracy/spells/moat.json"
 	]
 }
